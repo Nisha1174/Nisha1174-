@@ -6,8 +6,7 @@
 <td width="68%" valign="middle">
 
 <h1 align="left">
-NISHA<br/>
-KUMARI<span>.</span>
+NISHA KUMARI<span>.</span>
 </h1>
 
 <h3 align="left">JAVA BACKEND ENGINEER<br/>FULL STACK DEVELOPER</h3>
@@ -29,7 +28,7 @@ Building reliable software systems, secure APIs and scalable applications throug
 
 <br/><br/>
 
-<strong>ENGINEERING<br/>WITH PURPOSE.</strong>
+<strong>ENGINEERING WITH PURPOSE.</strong>
 
 <br/><br/>
 
