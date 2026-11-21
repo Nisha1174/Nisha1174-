@@ -1,30 +1,55 @@
 
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24104F,45:6842B8,100:087EAA&height=210&section=header&text=NISHA%20KUMARI.&fontSize=58&fontColor=FFFFFF&fontAlignY=42&animation=twinkling&desc=JAVA%20BACKEND%20%7C%20FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=65&descColor=E9E2FF" width="100%" alt="Nisha Kumari - Java Backend and Full Stack Developer"/>
+
+</div>
+
+<div align="center">
+
+<a href="YOUR_PORTFOLIO_URL">PORTFOLIO ↗</a>
+&nbsp; • &nbsp;
+<a href="https://www.linkedin.com/in/nisha-kumari-628681244/">LINKEDIN ↗</a>
+&nbsp; • &nbsp;
+<a href="mailto:nishamuz2004@gmail.com">EMAIL ↗</a>
+&nbsp; • &nbsp;
+<a href="https://github.com/Nisha1174">GITHUB ↗</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-Backend-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-Full%20Stack-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+
+</div>
+
+---
+
+<div align="center">
+
 <table>
 <tr>
 <td width="68%" valign="middle">
 
-<div align="left">
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=100&text=NISHA%20KUMARI.&fontSize=48&fontColor=gradient&fontAlign=0&fontAlignY=65&animation=twinkling&desc=" width="100%" alt="Nisha Kumari"/>
-</div>
+<h2>BUILDING SOFTWARE THAT SOLVES REAL PROBLEMS.</h2>
 
-<h3 align="left">JAVA BACKEND ENGINEER<br/>FULL STACK DEVELOPER</h3>
-
-<p align="left">
-Building reliable software systems, secure APIs and scalable applications through thoughtful engineering.
+<p>
+I'm <strong>Nisha Kumari</strong>, a Computer Science Engineering graduate and Java Backend & Full Stack Developer.
 </p>
 
-<p align="left">
-<a href="YOUR_PORTFOLIO_URL">PORTFOLIO ↗</a> &nbsp; /
-<a href="https://www.linkedin.com/in/nisha-kumari-628681244/">LINKEDIN ↗</a> &nbsp; /
-<a href="mailto:nishamuz2004@gmail.com">CONTACT ↗</a>
+<p>
+I enjoy designing secure backend systems, developing REST APIs, managing databases and building responsive web applications.
+</p>
+
+<p>
+Currently working as a <strong>Java Full Stack Software Developer Intern at Softsynth Software Solution</strong>, contributing to real-world software projects.
 </p>
 
 </td>
 <td width="32%" align="center" valign="middle">
 
-<img src="https://skillicons.dev/icons?i=java,spring,react,mysql&perline=2&theme=dark" width="150"/>
+<img src="https://skillicons.dev/icons?i=java,spring,react,mysql&perline=2&theme=dark" width="155"/>
 
 <br/><br/>
 
@@ -42,29 +67,18 @@ Building reliable software systems, secure APIs and scalable applications throug
 
 ---
 
-<div align="center">
-
-**JAVA 21** &nbsp; · &nbsp; **SPRING BOOT** &nbsp; · &nbsp; **SPRING SECURITY** &nbsp; · &nbsp; **REACT.JS** &nbsp; · &nbsp; **MYSQL**
-
-</div>
-
----
-
 ## 01 / PROFESSIONAL PROFILE
 
-I'm **Nisha Kumari**, a Java Backend & Full Stack Developer with a B.Tech in Computer Science Engineering and hands-on experience developing real-world software applications.
-
-Currently working as a **Java Full Stack Software Developer Intern at Softsynth Software Solution**, contributing to backend and full-stack application development.
-
-My focus is on writing maintainable code, developing secure REST APIs, designing database-driven applications and building practical software solutions.
-
+- **Name:** Nisha Kumari
 - **Current Role:** Java Full Stack Software Developer Intern
 - **Company:** Softsynth Software Solution
-- **Backend:** Java, Spring Boot, Spring MVC, Spring Security
-- **Frontend:** React.js, JavaScript, HTML5, CSS3
-- **Database:** MySQL, Oracle SQL, PL/SQL
-- **Education:** B.Tech Computer Science Engineering
+- **Experience:** Software development internship experience
+- **Education:** B.Tech – Computer Science Engineering
+- **University:** Bihar Engineering University
 - **CGPA:** 8.85 / 10
+- **Graduation:** 2025
+
+My engineering interests include backend architecture, secure authentication, database-driven applications, API development and modern frontend technologies.
 
 ---
 
@@ -72,31 +86,33 @@ My focus is on writing maintainable code, developing secure REST APIs, designing
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,js,cpp,python&theme=dark" />
-</p>
+<div>
+<img src="https://skillicons.dev/icons?i=java,js,cpp,python&theme=dark"/>
+</div>
 
-### Backend Engineering
+`Java 8` · `Java 11` · `Java 17` · `Java 21` · `JavaScript` · `C++` · `Python`
 
-<p>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" />
-</p>
+### Backend Development
 
-`Java 8 / 11 / 17 / 21` · `Spring Boot` · `Spring MVC` · `Spring Security` · `Hibernate` · `Spring Data JPA` · `REST APIs` · `JWT` · `Microservices`
+<div>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark"/>
+</div>
+
+`Spring Boot` · `Spring MVC` · `Spring Security` · `Hibernate` · `Spring Data JPA` · `REST APIs` · `JWT` · `Microservices`
 
 ### Frontend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite&theme=dark" />
-</p>
+<div>
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite&theme=dark"/>
+</div>
 
 `React.js` · `JavaScript` · `HTML5` · `CSS3` · `Responsive Design`
 
-### Database & Tools
+### Database & Development Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,git,github,maven,jenkins,postman,vscode&theme=dark" />
-</p>
+<div>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,git,github,maven,jenkins,postman,vscode&theme=dark"/>
+</div>
 
 `MySQL` · `Oracle SQL` · `PL/SQL` · `MongoDB` · `Redis` · `Kafka` · `Git` · `GitHub` · `Maven` · `Jenkins` · `Postman`
 
@@ -108,14 +124,15 @@ My focus is on writing maintainable code, developing secure REST APIs, designing
 
 **Softsynth Software Solution**
 
-`June 2026 – Present`
+<code>June 2026 – Present</code>
 
 - Developing backend applications using Java and Spring Boot.
-- Building RESTful APIs and implementing authentication and authorization.
-- Working with Spring Security, JWT, Hibernate and Spring Data JPA.
+- Building RESTful APIs for application functionality.
+- Implementing authentication and authorization using Spring Security and JWT.
+- Working with Hibernate and Spring Data JPA for database operations.
 - Managing relational database operations using MySQL.
-- Contributing to full-stack application development and frontend-backend integration.
-- Working on real-world software development projects.
+- Contributing to frontend-backend integration and full-stack development.
+- Working on real-world enterprise software projects.
 
 ---
 
@@ -128,12 +145,13 @@ My focus is on writing maintainable code, developing secure REST APIs, designing
 A web-based application designed to manage mechanical inspections, product revisions, measurement records and approval workflows.
 
 **Key Modules**
+
 - User and role management
 - Product and drawing management
 - Product revision tracking
 - Inspection management
 - Measurement tracking
-- Approval workflows
+- Inspection approval workflows
 
 **Technology Stack**
 
@@ -148,6 +166,7 @@ A web-based application designed to manage mechanical inspections, product revis
 A backend-focused application for financial services operations, administrative management and secure access.
 
 **Key Modules**
+
 - JWT-based authentication
 - Role-based access control
 - Admin and customer access
@@ -168,6 +187,7 @@ A backend-focused application for financial services operations, administrative 
 A Blinkit-inspired e-commerce application focused on product discovery, secure authentication and order management.
 
 **Key Modules**
+
 - User authentication and authorization
 - Product and category management
 - Shopping cart management
@@ -188,6 +208,7 @@ A Blinkit-inspired e-commerce application focused on product discovery, secure a
 A food delivery platform featuring user authentication, restaurant discovery and order-related functionality.
 
 **Key Modules**
+
 - User signup and login
 - Food and restaurant browsing
 - Cart management
@@ -214,13 +235,13 @@ A food delivery platform featuring user authentication, restaurant discovery and
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nisha1174&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nisha1174&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nisha1174&layout=compact&theme=transparent&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nisha1174&layout=compact&theme=transparent&hide_border=true"/>
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=Nisha1174&theme=transparent&hide_border=true" />
+<img width="80%" src="https://streak-stats.demolab.com?user=Nisha1174&theme=transparent&hide_border=true"/>
 
 </div>
 
