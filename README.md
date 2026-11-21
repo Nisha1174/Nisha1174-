@@ -5,9 +5,9 @@
 <tr>
 <td width="68%" valign="middle">
 
-<h1 align="left">
-NISHA KUMARI<span>.</span>
-</h1>
+<div align="left">
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=100&text=NISHA%20KUMARI.&fontSize=48&fontColor=gradient&fontAlign=0&fontAlignY=65&animation=twinkling&desc=" width="100%" alt="Nisha Kumari"/>
+</div>
 
 <h3 align="left">JAVA BACKEND ENGINEER<br/>FULL STACK DEVELOPER</h3>
 
